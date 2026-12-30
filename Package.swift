@@ -36,8 +36,8 @@ let package = Package(
     ),
     .binaryTarget(
       name: "BanubaLicenseServicingSDK",
-      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaLicenseServicingSDK/0.55.3-appetize.0/BanubaLicenseServicingSDK-0.55.3-appetize.0.xcframework.zip",
-      checksum: "d0f0b6544e7fcf80590c6c577b701e053c760a967a0485a9792b4580cff61b41"
+      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaLicenseServicingSDK/1.55.4/BanubaLicenseServicingSDK-1.55.4.xcframework.zip",
+      checksum: "2f97b653129a9aa0b2478c905c10d9e19a11562a71c4bb5b0fe31af01c363e65"
     )
   ]
 )
